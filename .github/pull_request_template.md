@@ -7,7 +7,7 @@
 - [ ] Use a meaningful title for the Pull Request. Include the name of the jslib added/modified.
 - [ ] Fill the description section of the Pull Request. 
 - [ ] Test the change in your code, and ensure the `npm run test` command succeeds.
-- [ ] Run `yarn run generate-homepage` locally and verify the new homepage `/lib/index.html` file looks legit.
+- [ ] Run `npm run generate-homepage` locally and verify the new homepage `/lib/index.html` file looks legit.
 
 **Select one of these and delete the others**:
 

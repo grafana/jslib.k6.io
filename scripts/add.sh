@@ -4,7 +4,7 @@ set -e
 
 
 echo -e "\nAdding new lib $1"
-yarn add $1
+npm install $1
 
 echo -e "\nAdd to support map"
 node scripts/add-to-supported.js $1
